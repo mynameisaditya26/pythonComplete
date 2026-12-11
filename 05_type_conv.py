@@ -1,0 +1,6 @@
+print(5 + 2.0)
+print(int('45') + 5)
+print(str('7') + '7')
+print(float(9.5) * 3)
+print(int(9.9) * 3)
+print(complex(2, 3))
